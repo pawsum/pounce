@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Pounce",
+  "version": "1.0.0",
+  "description": "A pawsome tool that pounces on YouTube ads and speeds through them.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pounce@example.com",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
